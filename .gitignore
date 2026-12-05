@@ -1,0 +1,6 @@
+cli/
+harness/
+RULES.txt
+kit.json
+competition.yaml
+__pycache__/
